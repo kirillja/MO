@@ -1,0 +1,66 @@
+[
+  {
+    "solution": {
+      "lambda_1": "-1/2",
+      "x": "-2",
+      "y": "-2"
+    },
+    "value": "4",
+    "residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "rank": 1,
+    "reduced_hessian": "Matrix([[-4]])",
+    "classification": "Строгий условный локальный максимум"
+  },
+  {
+    "solution": {
+      "lambda_1": "1/2",
+      "x": "-2",
+      "y": "2"
+    },
+    "value": "-4",
+    "residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "rank": 1,
+    "reduced_hessian": "Matrix([[4]])",
+    "classification": "Строгий условный локальный минимум"
+  },
+  {
+    "solution": {
+      "lambda_1": "1/2",
+      "x": "2",
+      "y": "-2"
+    },
+    "value": "-4",
+    "residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "rank": 1,
+    "reduced_hessian": "Matrix([[4]])",
+    "classification": "Строгий условный локальный минимум"
+  },
+  {
+    "solution": {
+      "lambda_1": "-1/2",
+      "x": "2",
+      "y": "2"
+    },
+    "value": "4",
+    "residuals": [
+      "0",
+      "0",
+      "0"
+    ],
+    "rank": 1,
+    "reduced_hessian": "Matrix([[-4]])",
+    "classification": "Строгий условный локальный максимум"
+  }
+]
